@@ -1,0 +1,155 @@
+/* styles.css */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.button{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 10px;
+    margin-left: 20px;
+  }
+  .button:hover {
+    background-color: gray; /* Darker background on hover */
+    border-radius: 10px;
+  }
+  .butto{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 10px;
+    margin-left: 30px;
+  }
+  .butto:hover {
+    background-color: grey; /* Darker background on hover */
+    border-radius: 10px;
+  }
+  .but{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 10px;
+    margin-left: 40px;
+  }
+  .but:hover {
+    background-color: gray; /* Darker background on hover */
+    border-radius: 10px;
+  }
+
+  .b{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 10px;
+    margin-left: 20px;
+  }
+  .b:hover {
+    background-color: gray; /* Darker background on hover */
+    border-radius: 10px;
+  }
+  .t{
+    cursor: pointer;
+    background-color: blue;
+    border-radius: 10px;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 10px;
+    margin-left: 800px;
+  }
+  .t:hover {
+    background-color: gray; /* Darker background on hover */
+    border-radius: 10px;
+  }
+  
+  h1{
+    color: white;
+    padding-top: 20px;
+    margin-left: 1px;
+  }
+  h4{
+    color: white;
+    padding-top: 20px;
+    margin-left: 1px;
+    width: 550px;
+  }
+  .container {
+    display: flex;
+    align-items: center; /* Vertically center items */
+    gap: 1px; /* Space between image and text */
+}
+
+.image {
+    width: 800px; /* Adjust size as needed */
+    margin-left: 0.5px;
+    padding-top: 10px;
+    margin-right: 2px;
+    height: 500px;
+}
+
+.text {
+    max-width: 567px; /* Adjust text area width as needed */
+    padding-top: 1px;
+}
+.prime{
+    width: 200px;
+}
+.q{
+    background-color: blue;
+    color: white;
+    width: 300px;
+    height: 10vh;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+.link{
+    color: white;
+    font-size: x-large;
+}
+.p{
+  background-color:limegreen;
+  font-size: larger;
+  color: white;
+  width: 200px;
+  height: 20vh;
+  margin-top: 50px;
+  margin-left: 30px;
+}
+.w{
+   display: flex;
+   flex-wrap: wrap;
+}
+#language-dropdown {
+  padding: 5px;
+  font-size: 16px;
+  background: transparent;
+  color: red;
+  cursor: pointer;
+}
